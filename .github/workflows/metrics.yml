@@ -24,4 +24,4 @@ jobs:
           # plugin_languages_details: percentage, lines
           plugin_languages_limit: 6
           plugin_languages_ignored: cmake, shell, HTML, CSS, SASS, SCSS, GDScript, Dart
-          plugin_languages_skipped: lowlighter/metrics, Rakantor/fedora-workstation-configs, Rakantor/mint-cinnamon-configs, Rakantor/WanaKana, Rakantor/Cashew, Rakantor/cors-anywhere
+          plugin_languages_skipped: lowlighter/metrics, Rakantor/fedora-workstation-configs, Rakantor/mint-cinnamon-configs, Rakantor/WanaKana, Rakantor/cors-anywhere, Rakantor/vienna-2
